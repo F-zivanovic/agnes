@@ -161,7 +161,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin-top:47px}
 .card{display:flex;flex-direction:column;height:412px;border-bottom:1px solid var(--line)}
 .card .th{height:220px;overflow:hidden;position:relative}
-.card .bd{position:absolute;left:16px;top:16px;width:100px;height:28px;background:var(--yel);padding:6px 12px;font-size:10px;line-height:14px;font-weight:500;color:var(--ink)}
+.card .bd{position:absolute;left:16px;top:16px;height:28px;background:var(--yel);padding:6px 12px;font-size:10px;line-height:14px;font-weight:500;color:var(--ink)}
 .card .th img{transition:transform .5s ease}
 .card:hover .th img{transform:scale(1.03)}
 .card .src{font-size:11px;line-height:15.4px;font-weight:500;color:var(--mute);margin:20px 0 0}
@@ -234,8 +234,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 <section class="team"><div class="wrap">
   <div><h2 class="disp">TOGETHER FROM DAY ONE.</h2><p>The team behind the journey.</p></div>
   <div class="logos">
-    <div class="ad"><img src="img/adidas.png" alt="adidas"></div>
-    <a class="ik" href="https://ikaikasports.com/home/" target="_blank" rel="noopener"><img src="img/ikaika.png" alt="Ikaika Sports"></a>
+    <a class="ad" href="https://www.adidas.com" target="_blank" rel="noopener"><img src="img/adidas.png" alt="adidas"></a>
+    <a class="ik" href="https://www.ikaikasports.com" target="_blank" rel="noopener"><img src="img/ikaika.png" alt="Ikaika Sports"></a>
   </div>
 </div></section>
 
@@ -255,7 +255,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
   <h2 class="disp">Official sports nutrition &amp; bicarbonate partner</h2>
   <p class="sub">Fuel. Train. Fuel. Recover. Repeat.</p>
   </div>
-  <div class="mt"><img src="img/maurten.png" alt="Maurten"></div>
+  <a class="mt" href="https://www.maurten.com" target="_blank" rel="noopener"><img src="img/maurten.png" alt="Maurten"></a>
 </div></section>
 
 <style>
@@ -358,26 +358,26 @@ const L=(t,h)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
 const cr=t=>`<span class="credit">${t}</span>`;
 const life=[
  ['g1','life01','Agnes at adidas Home of Innovation','adidas product development and validation'],
- ['g1','life02','Agnes with a friend','The people along the way, with '+L('Meziane Benhammou','https://worldathletics.org/athletes/france/meziane-benhammou-15239537')],
+ ['g1','life02','Agnes with a friend','The people along the way, with '+L('Meziane Benhammou','https://www.instagram.com/meziane_bhm/?hl=en')],
  ['g1','life03','Agnes at the finish in Tokyo','In her element'],
  ['g2','life04','Portrait of Agnes','A quiet kind of strength'],
  ['g2','life05','Agnes with her gold medal','A moment of gold'],
- ['g2','life06','Agnes with Julien Di Maria','The team along the way, with '+L('Ikaika Sports','https://ikaikasports.com/home/')+'\' '+L('Julien Di Maria','https://www.instagram.com/julien.dimaria/')],
+ ['g2','life06','Agnes with Julien Di Maria','The team along the way, with '+L('Ikaika Sports’ Julien Di Maria','https://www.ikaikasports.com')],
  ['g3','life07','Agnes racing in Brussels','Focus in every stride'],
  ['g3','life08','Agnes in a quiet moment','Before the noise'],
  ['g3','life09','Agnes kneeling after a race','Everything given'],
  ['g3','life10','Agnes praying before a race','A prayer before each training &amp; race'],
  ['g5','ruth','Agnes watching a cross country race with Ruth Bundotich','Always with my first coach and mentor, Ruth Bundotich (Madam Ruth)'+cr('Sarah Waiswa - ESPN'),'wide'],
- ['g5','nyc','Agnes and Davor Savija above Central Park, New York','The team along the way, with '+L('Ikaika Sports','https://ikaikasports.com/home/')+'\' Davor Savija','wide'],
+ ['g5','nyc','Agnes and Davor Savija above Central Park, New York','The team along the way, with '+L('Ikaika Sports’ Davor Savija','https://www.ikaikasports.com'),'wide'],
  ['g4','life11','Agnes training with a group','The everyday miles'],
  ['g4','life12','Agnes with her mother at their rural home','Back to nature with my mom, at our rural home'+cr('Nichole Sobecki - National Geographic')],
  ['g4','life13','Agnes on a training run','Moving forward, together'],
  ['g6','bliss','Agnes smiling under an umbrella after the Valencia Marathon','Marathon debut bliss'],
  ['g6','village','Agnes with the Kenyan flag after her marathon debut','It took a village ♥️'],
  ['g6','wheels','Agnes’s race shoe marked Valencia debut 2:15:31 PB','Wheels'],
- ['g7','team-a','Agnes with the Ikaika Sports team in Valencia','The team along the way, with some of Ikaika Sports’ people'],
+ ['g7','team-a','Agnes with the Ikaika Sports team in Valencia','The team along the way, '+L('with some of Ikaika Sports’ people','https://www.ikaikasports.com')],
  ['g7','celebrations','Agnes enjoying a dessert','Quality celebrations are important','top'],
- ['g7','team-b','Agnes with the Ikaika Sports team in Valencia old town','The team along the way, with some of Ikaika Sports’ people']];
+ ['g7','team-b','Agnes with the Ikaika Sports team in Valencia old town','The team along the way, '+L('with some of Ikaika Sports’ people','https://www.ikaikasports.com')]];
 life.forEach(([g,f,a,c,cl],i)=>document.getElementById(g).insertAdjacentHTML('beforeend',`<figure style="margin:0"${cl==='wide'?' class="wide"':''}><div class="ph"><img src="img/${f}.jpg" alt="${a}"${cl==='top'?' class="top"':''}></div><figcaption class="cap">${String(i+1).padStart(2,'0')} / ${c}</figcaption></figure>`));
 
 const cards=[
