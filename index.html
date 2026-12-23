@@ -161,7 +161,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 32px;margin-top:47px}
 .card{display:flex;flex-direction:column;height:412px;border-bottom:1px solid var(--line)}
 .card .th{height:220px;overflow:hidden;position:relative}
-.card .bd{position:absolute;left:16px;top:16px;width:100px;height:28px;background:var(--yel);padding:6px 12px;font-size:10px;line-height:14px;font-weight:500;color:var(--ink)}
+.card .bd{position:absolute;left:12px;top:12px;height:22px;padding:0 8px;display:flex;align-items:center;background:var(--yel);font-size:9px;line-height:1;font-weight:500;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
 .card .th img{transition:transform .5s ease}
 .card:hover .th img{transform:scale(1.03)}
 .card .src{font-size:11px;line-height:15.4px;font-weight:500;color:var(--mute);margin:20px 0 0}
@@ -382,17 +382,17 @@ life.forEach(([g,f,a,c,cl],i)=>document.getElementById(g).insertAdjacentHTML('be
 
 const cards=[
  ['01 / ATHLETICS WEEKLY','Agnes Jebet Ngetich stars on her marathon debut in Valencia','Read story','https://athleticsweekly.com/news/agnes-jebet-ngetich-stars-on-her-marathon-debut-in-valencia-1040014320/','aw-debut','NEWS'],
- ['02 / ESPN','They run. They win. The danger grows.','Read story','https://www.espn.com/olympics/trackandfield/story/_/id/50299709/kenyan-women-marathon-champions-danger-grows'],
- ['03 / CITIUS MAG · YOUTUBE','Agnes Ngetich on her difficult upbringing &amp; becoming the fastest woman in history over 10K','Watch interview','https://www.youtube.com/watch?v=aZ1OnMXRYQ0'],
- ['04 / MAURTEN','Agnes Jebet Ngetich — more than a story','Read story','https://www.maurten.com/magazine/agnes-jebet-ngetich-more-than-a-story'],
- ['05 / PODIUM ATHLETICS · YOUTUBE','Agnes Ngetich | World cross country champion and 10k road world record holder','Watch interview','https://www.youtube.com/watch?v=1NkxlnekHz0'],
- ['06 / WORLD ATHLETICS','Ngetich to make marathon debut against Tesfay in Valencia','Read story','https://worldathletics.org/competitions/world-athletics-label-road-races/news/valencia-marathon-ngetich-tesfay-jepkosgei-kejelcha'],
- ['07 / PURAVIDA SPORTS AFRICA','“I’m physically and mentally ready”: preparing for her Valencia marathon debut','Read story','https://www.puravidasportsafrica.co.ke/exclusive-im-physically-and-mentally-ready-how-agnes-ngetich-has-prepared-for-her-december-6-marathon-debut-in-valencia'],
- ['08 / BBC SPORT','Agnes Ngetich breaks women-only half-marathon record','Read story','https://www.bbc.com/sport/athletics/articles/cq2e0ve219dxo'],
- ['09 / WORLD ATHLETICS','Gold, guidance and greatness: Ngetich’s historic win','Read story','https://worldathletics.org/competitions/world-athletics-cross-country-championships/46th-world-athletics-cross-country-championsh-7206650/news/feature/agnes-ngetich-kenya-cross-country'],
- ['10 / WORLD ATHLETICS','Ngetich delivers masterclass to maintain Kenyan win streak in Tallahassee','Read story','https://worldathletics.org/competitions/world-athletics-cross-country-championships/46th-world-athletics-cross-country-championsh-7206650/news/report/world-cross-tallahassee-26-senior-women'],
- ['11 / WORLD ATHLETICS','Ngetich breaks women-only world 10km record with 29:27 in Herzogenaurach','Read story','https://worldathletics.org/news/report/ngetich-women-only-world-10km-record-herzogenaurach'],
- ['12 / REUTERS','Ngetich breaks world 10 km record in Valencia','Read story','https://www.reuters.com/sports/athletics/ngetich-breaks-world-10-km-record-valencia-2024-01-14/']];
+ ['02 / ESPN','They run. They win. The danger grows.','Read story','https://www.espn.com/olympics/trackandfield/story/_/id/50299709/kenyan-women-marathon-champions-danger-grows',null,'FEATURE'],
+ ['03 / CITIUS MAG · YOUTUBE','Agnes Ngetich on her difficult upbringing &amp; becoming the fastest woman in history over 10K','Watch interview','https://www.youtube.com/watch?v=aZ1OnMXRYQ0',null,'VIDEO'],
+ ['04 / MAURTEN','Agnes Jebet Ngetich — more than a story','Read story','https://www.maurten.com/magazine/agnes-jebet-ngetich-more-than-a-story',null,'FEATURE'],
+ ['05 / PODIUM ATHLETICS · YOUTUBE','Agnes Ngetich | World cross country champion and 10k road world record holder','Watch interview','https://www.youtube.com/watch?v=1NkxlnekHz0',null,'VIDEO'],
+ ['06 / WORLD ATHLETICS','Ngetich to make marathon debut against Tesfay in Valencia','Read story','https://worldathletics.org/competitions/world-athletics-label-road-races/news/valencia-marathon-ngetich-tesfay-jepkosgei-kejelcha',null,'NEWS'],
+ ['07 / PURAVIDA SPORTS AFRICA','“I’m physically and mentally ready”: preparing for her Valencia marathon debut','Read story','https://www.puravidasportsafrica.co.ke/exclusive-im-physically-and-mentally-ready-how-agnes-ngetich-has-prepared-for-her-december-6-marathon-debut-in-valencia',null,'INTERVIEW'],
+ ['08 / BBC SPORT','Agnes Ngetich breaks women-only half-marathon record','Read story','https://www.bbc.com/sport/athletics/articles/cq2e0ve219dxo',null,'NEWS'],
+ ['09 / WORLD ATHLETICS','Gold, guidance and greatness: Ngetich’s historic win','Read story','https://worldathletics.org/competitions/world-athletics-cross-country-championships/46th-world-athletics-cross-country-championsh-7206650/news/feature/agnes-ngetich-kenya-cross-country',null,'FEATURE'],
+ ['10 / WORLD ATHLETICS','Ngetich delivers masterclass to maintain Kenyan win streak in Tallahassee','Read story','https://worldathletics.org/competitions/world-athletics-cross-country-championships/46th-world-athletics-cross-country-championsh-7206650/news/report/world-cross-tallahassee-26-senior-women',null,'RACE REPORT'],
+ ['11 / WORLD ATHLETICS','Ngetich breaks women-only world 10km record with 29:27 in Herzogenaurach','Read story','https://worldathletics.org/news/report/ngetich-women-only-world-10km-record-herzogenaurach',null,'RACE REPORT'],
+ ['12 / REUTERS','Ngetich breaks world 10 km record in Valencia','Read story','https://www.reuters.com/sports/athletics/ngetich-breaks-world-10-km-record-valencia-2024-01-14/',null,'NEWS']];
 document.getElementById('cards').innerHTML=cards.map(([s,t,g,h,im,bd],i)=>`<a class="card" href="${h}" target="_blank" rel="noopener"><div class="th"><img src="img/${im||'th'+String(i+1).padStart(2,'0')}.jpg" alt="">${bd?`<span class="bd">${bd}</span>`:''}</div><p class="src">${s}</p><h3 class="disp">${t}</h3><span class="go">${g} ↗</span></a>`).join('');
 
 const menu=document.getElementById('menu'),mb=document.getElementById('menuBtn');
